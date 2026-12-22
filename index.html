@@ -1,0 +1,425 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Azza ❤️</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ min-height:100vh;
+ background:radial-gradient(circle at top,#71304e,#160b1b 75%);
+ color:white;
+ font-family:Georgia,serif;
+ text-align:center;
+ overflow-x:hidden;
+}
+
+.container{
+ width:90%;
+ max-width:520px;
+ margin:35px auto;
+ padding:27px 20px;
+ background:#ffffff0c;
+ border:1px solid #ffffff25;
+ border-radius:25px;
+ backdrop-filter:blur(12px);
+ box-shadow:0 0 35px #ff83b533;
+}
+
+h1{
+ color:#ffc0d7;
+ font-size:36px;
+ text-shadow:0 0 18px #ff80b0;
+}
+
+h2{color:#ffbad3}
+
+p{line-height:1.9;color:#f9dce8}
+
+button{
+ border:0;
+ border-radius:30px;
+ padding:13px 22px;
+ margin:8px;
+ background:linear-gradient(135deg,#ff9abb,#c83d78);
+ color:white;
+ font-size:15px;
+ cursor:pointer;
+ transition:.3s;
+}
+
+button:hover{transform:scale(1.07)}
+
+.heart{
+ position:fixed;
+ bottom:-30px;
+ pointer-events:none;
+ animation:float 8s linear forwards;
+ z-index:-1;
+}
+
+@keyframes float{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+#letter,#memories,#final,#flower{
+ display:none;
+ animation:show 1.3s ease;
+}
+
+@keyframes show{
+ from{opacity:0;transform:translateY(25px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+.envelope{
+ font-size:90px;
+ margin:35px;
+ cursor:pointer;
+ animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+ 50%{transform:scale(1.13)}
+}
+
+.divider{
+ height:1px;
+ background:#ffb4ce55;
+ margin:25px 0;
+}
+
+.message{
+ text-align:left;
+ line-height:2;
+ color:#ffe5ee;
+ font-size:16px;
+}
+
+.special{
+ color:#ffb5d0;
+ text-align:center;
+ font-size:20px;
+}
+
+.jar{
+ font-size:75px;
+ cursor:pointer;
+ margin:20px;
+ transition:.4s;
+}
+
+.jar:hover{transform:scale(1.15)}
+
+.note{
+ display:none;
+ background:#ffffff12;
+ border:1px solid #ffb6d044;
+ padding:20px;
+ border-radius:18px;
+ margin:15px 0;
+ color:#ffe1ed;
+ line-height:1.8;
+ animation:show 1s;
+}
+
+.flower{
+ font-size:100px;
+ animation:bloom 3s infinite alternate;
+}
+
+@keyframes bloom{
+ from{transform:scale(.8)}
+ to{transform:scale(1.15)}
+}
+
+#answer{
+ display:none;
+ color:#ffc2d9;
+ font-size:20px;
+ line-height:1.8;
+ margin:20px 0;
+}
+
+footer{
+ margin:30px 0 5px;
+ color:#dca7bb;
+ font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>For Azza ❤️</h1>
+<p><i>A little world made just for you...</i></p>
+
+<div id="home">
+
+<div class="envelope" onclick="openLetter()">💌</div>
+
+<h2>Hey Azza...</h2>
+<p>
+There are things I couldn't express with words,
+so I decided to create something from my heart.
+</p>
+
+<button onclick="openLetter()">Open Your Letter ❤️</button>
+
+</div>
+
+<!-- LETTER -->
+
+<div id="letter">
+
+<h2>Dear Azza 🌹</h2>
+<div class="divider"></div>
+
+<div class="message">
+
+<p class="special">I'm truly sorry, Azza. 🥺</p>
+
+<p>
+I don't know where to start, but I know that
+I owe you a sincere apology.
+</p>
+
+<p>
+I'm sorry for every word that hurt you,
+every moment that made you sad,
+and every time I failed to understand your feelings.
+</p>
+
+<p>
+I know that I'm not perfect.
+I make mistakes, I sometimes say the wrong things,
+and sometimes I don't know how to express
+what is inside my heart.
+</p>
+
+<p>
+But I never wanted to become a reason
+for your sadness.
+You deserve beautiful moments, genuine love,
+peace, and happiness.
+</p>
+
+<p>
+Azza, I don't expect you to forget everything
+just because I'm saying sorry.
+I only hope you can see that these words
+come from a sincere heart.
+</p>
+
+<p>
+If I could turn back time,
+I would choose my words more carefully,
+listen more, understand more,
+and never take your feelings for granted.
+</p>
+
+<p class="special">
+I'm sorry for everything, Azza. ❤️
+</p>
+
+<p>
+I'm not asking you to forgive me immediately.
+I just want a chance to make things right,
+not only through words, but through actions.
+</p>
+
+</div>
+
+<div class="divider"></div>
+
+<button onclick="next('letter','memories')">
+Discover Something Special ✨
+</button>
+
+</div>
+
+<!-- MEMORY JAR -->
+
+<div id="memories">
+
+<h2>A Little Jar of Feelings 🫙</h2>
+
+<p>
+Azza, choose each little heart.
+There is a message waiting for you.
+</p>
+
+<div class="jar" onclick="note(0)">💗</div>
+<div class="note" id="n0">
+You deserve to smile every single day.
+Never forget how special you are. ❤️
+</div>
+
+<div class="jar" onclick="note(1)">💖</div>
+<div class="note" id="n1">
+I'm sorry for the moments when I made
+your heart feel heavy. 🥺
+</div>
+
+<div class="jar" onclick="note(2)">💕</div>
+<div class="note" id="n2">
+If I could change one thing,
+it would be every moment I made you sad.
+</div>
+
+<div class="jar" onclick="note(3)">💝</div>
+<div class="note" id="n3">
+Your feelings matter.
+Your happiness matters.
+And you deserve to be heard.
+</div>
+
+<div class="jar" onclick="note(4)">❤️</div>
+<div class="note" id="n4">
+This little website is just a small way
+to say something my heart wants you to know:
+I'm truly sorry, Azza.
+</div>
+
+<div class="divider"></div>
+
+<button onclick="next('memories','flower')">
+One More Surprise 🌹
+</button>
+
+</div>
+
+<!-- FLOWER -->
+
+<div id="flower">
+
+<h2>A Flower For You 🌷</h2>
+
+<div class="flower">🌹</div>
+
+<p>
+If I could give you one thing,
+it would be the ability to see yourself
+through my eyes.
+</p>
+
+<p class="special">
+You deserve all the beautiful things
+this world has to offer. ❤️
+</p>
+
+<button onclick="next('flower','final')">
+One Last Thing... 🥺
+</button>
+
+</div>
+
+<!-- FINAL -->
+
+<div id="final">
+
+<h2>One Last Thing, Azza... ❤️</h2>
+
+<div style="font-size:85px">🫶</div>
+
+<p>
+I cannot change the past,
+but I can learn from it.
+I cannot promise to be perfect,
+but I can promise to try to be better.
+</p>
+
+<div class="divider"></div>
+
+<h2>Can You Forgive Me? 🥺</h2>
+
+<p>
+Whatever your answer is,
+I will respect your feelings.
+</p>
+
+<button onclick="forgive()">
+I Forgive You ❤️
+</button>
+
+<button onclick="time()">
+I Need More Time 🌷
+</button>
+
+<div id="answer"></div>
+
+<div class="divider"></div>
+
+<p class="special">
+Thank you for taking the time
+to read my little letter, Azza. 💗
+</p>
+
+<footer>
+Made with a sincere heart, just for Azza ❤️
+</footer>
+
+</div>
+
+</div>
+
+<script>
+
+function openLetter(){
+ document.getElementById("home").style.display="none";
+ document.getElementById("letter").style.display="block";
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function next(oldPage,newPage){
+ document.getElementById(oldPage).style.display="none";
+ document.getElementById(newPage).style.display="block";
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function note(number){
+ let el=document.getElementById("n"+number);
+ el.style.display=el.style.display==="block"?"none":"block";
+}
+
+function forgive(){
+ document.getElementById("answer").style.display="block";
+ document.getElementById("answer").innerHTML=
+ "Thank you, Azza... 🥹❤️<br><br>"+
+ "This means more than you know.<br>"+
+ "I'll do my best to make things better.";
+ for(let i=0;i<30;i++) createHeart();
+}
+
+function time(){
+ document.getElementById("answer").style.display="block";
+ document.getElementById("answer").innerHTML=
+ "Take all the time you need, Azza. 🌷<br><br>"+
+ "I won't rush your heart.<br>"+
+ "Your feelings deserve respect.";
+}
+
+function createHeart(){
+ let h=document.createElement("div");
+ h.className="heart";
+ h.innerHTML=["❤️","💗","💕","💖","🌹"][Math.floor(Math.random()*5)];
+ h.style.left=Math.random()*100+"vw";
+ h.style.fontSize=(15+Math.random()*25)+"px";
+ h.style.animationDuration=(5+Math.random()*5)+"s";
+ document.body.appendChild(h);
+ setTimeout(()=>h.remove(),10000);
+}
+
+setInterval(createHeart,800);
+
+</script>
+
+</body>
+</html>
